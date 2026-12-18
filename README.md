@@ -79,7 +79,7 @@ Under review:
 ### Outside code
 
 - **Sport:** Director of Sports for the UVic Engineering and Computer Science Students' Society.
-- **History:** I wrote *Merit Under Empire* (Leanpub, 2026), a short history of Napoleon's lycées and the Legion of Honour. The portrait on my card is Alexander the Great, drawn in dots from a marble head in the British Museum.
+- **History:** I wrote [*Merit Under Empire*](https://leanpub.com/mue_napoleon) (Leanpub, 2026), a short history of Napoleon's lycées and the Legion of Honour. The portrait on my card is Alexander the Great, drawn in dots from a marble head in the British Museum.
 - **Community:** member of the Victoria Youth Advisory Council.
 - **Awards:** 1st place solo at the WECS Hackathon (2026). 1st place at the Winter Tech Festival (2025/26) with SecuLinux, an Android and web cybersecurity course I led a team of 4 to build. 6th of 150+ at Red Bull Basement (2026). Gold Medal in the Albanian national exams (2026).
 - **Languages:** Albanian (native), English (C1), German (A2), French (A2).
