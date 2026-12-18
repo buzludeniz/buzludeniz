@@ -1,9 +1,22 @@
-## Hi, I'm Deniz 👋
+<a href="https://denizikili.vercel.app">
+  <img src="fetch.svg" alt="A terminal window runs fastfetch. On the left is a dot portrait of Alexander the Great. On the right are Deniz's details: first year at the University of Victoria, based in Victoria, BC, software developer at Leanpub, earlier internships at IMB and Kineton, the projects skeinwise, quantview and devkit, upstream fixes, interests in football, history and quantitative finance, and the languages Albanian, English, German and French.">
+</a>
 
-I'm a developer in Victoria, BC, Canada. By day I do paid development work at
-**Ruboss**. The rest of the time I build my own tools and small products,
-mostly in TypeScript and Python, and I fix bugs upstream in the open-source
-tools I use.
+## Hi, I'm Deniz
+
+I'm a first-year student at the University of Victoria and a software developer at **Leanpub**, in Victoria, BC, Canada. At work I ship fixes and features to a production Ruby on Rails platform, test-first. The rest of the time I build my own tools and small products, mostly in TypeScript and Python, and I fix bugs upstream in the open-source tools I use.
+
+**Website:** [denizikili.vercel.app](https://denizikili.vercel.app). It is a study over Victoria's harbour, with a small computer on the desk that holds my work.
+
+**LinkedIn:** [linkedin.com/in/deniz-ikili](https://www.linkedin.com/in/deniz-ikili)
+
+### Where I've worked
+
+| Where | Role | When | What I did |
+| --- | --- | --- | --- |
+| Leanpub (Ruboss Technology Corp.), Victoria, BC | Software Developer | Nov 2026 to now | Ship fixes and features to the production Ruby on Rails platform, test-first. |
+| IMB (Instituti i Modelimeve në Biznes), Tirana | Intern | Oct 2025 to Mar 2026 | Built and deployed a full-stack Next.js and Firebase app to Google Cloud App Engine as the placement's capstone. |
+| Kineton Albania, Tirana | Programmer (internship) | Jun 2024 to Jun 2025 | Ranked first of 40+ interns and was offered a full-time role. Built a Vue.js HR module used by teams of 50 to 200 people. |
 
 ### What I'm building now
 
@@ -50,18 +63,31 @@ long-term memory over MCP. Version 1.0 is out on npm; try it with `npx skeinwise
 
 ### Open-source contributions
 
-When a tool I use has a bug I can fix, I send the fix upstream. Pull requests
-under review:
+When a tool I use has a bug I can fix, I send the fix upstream.
+
+Merged:
 
 - **Swift Foundation:** [count `.nth` weekdays within the year in yearly recurrence rules](https://github.com/swiftlang/swift-foundation/pull/2467)
-- **Swift Evolution metadata extractor:** [check that a proposal's title doesn't include its proposal ID](https://github.com/swiftlang/swift-evolution-metadata-extractor/pull/155)
-- **swift.org:** [add arm64 links to previous Windows snapshots](https://github.com/swiftlang/swift-org-website/pull/1611)
-- **Ruby LSP (Shopify):** [use the negotiated position encoding for request positions](https://github.com/Shopify/ruby-lsp/pull/4286)
 - **CycloneDX Python library:** [add the correctly spelled `ExternalReferenceType.RFC_9116`](https://github.com/CycloneDX/cyclonedx-python-lib/pull/1082)
+
+Under review:
+
+- **Ruby LSP (Shopify):** [use the negotiated position encoding for request positions](https://github.com/Shopify/ruby-lsp/pull/4286)
+- **swift.org:** [add arm64 links to previous Windows snapshots](https://github.com/swiftlang/swift-org-website/pull/1611)
+- **Swift Evolution metadata extractor:** [check that a proposal's title doesn't include its proposal ID](https://github.com/swiftlang/swift-evolution-metadata-extractor/pull/155)
+
+### Outside code
+
+- **Sport:** Director of Sports for the UVic Engineering and Computer Science Students' Society.
+- **History:** I wrote *Merit Under Empire* (Leanpub, 2026), a short history of Napoleon's lycées and the Legion of Honour. The portrait on my card is Alexander the Great, drawn in dots from a marble head in the British Museum.
+- **Community:** member of the Victoria Youth Advisory Council.
+- **Awards:** 1st place solo at the WECS Hackathon (2026). 1st place at the Winter Tech Festival (2025/26) with SecuLinux, an Android and web cybersecurity course I led a team of 4 to build. 6th of 150+ at Red Bull Basement (2026). Gold Medal in the Albanian national exams (2026).
+- **Languages:** Albanian (native), English (C1), German (A2), French (A2).
+- **Certification:** EC-Council Ethical Hacking Essentials.
 
 ### Tech I use
 
-**Languages:** TypeScript, JavaScript, Python, SQL, Ruby, Swift, Java
+**Languages:** TypeScript, JavaScript, Python, SQL, Ruby, Swift, Java, C++
 
 **Front end:** React, React Native (Expo), Vite, Tailwind CSS, Material UI
 
@@ -74,4 +100,9 @@ under review:
 ### Get in touch
 
 I'm open to collaborating on interesting projects. The easiest way to reach me
-is to open an issue on any of my repositories.
+is to open an issue on any of my repositories, or to message me on
+[LinkedIn](https://www.linkedin.com/in/deniz-ikili).
+
+---
+
+<sub>Card portrait from <a href="https://commons.wikimedia.org/wiki/File:Bust_Alexander_BM_1857.jpg">Bust Alexander BM 1857.jpg</a> by Jastrow (2006), public domain. Card font: a subset of DejaVu Sans Mono. Card and site design inspired by <a href="https://www.ivanluo.xyz/">Ivan Luo's ivanluo.xyz</a>.</sub>
