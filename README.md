@@ -1,4 +1,4 @@
-<img src="fetch.svg" alt="A terminal window runs fastfetch. On the left is a dot portrait of Alexander the Great. On the right are Deniz's details: first year at the University of Victoria, based in Victoria, BC, software developer at Leanpub, earlier internships at IMB and Kineton, the projects skeinwise, quantview and devkit, upstream work on swift-foundation, ccluster, ruby-lsp, stickler and cyclonedx, interests in football, history and quantitative finance, and the languages Albanian, English, German and French.">
+<img src="fetch.svg" alt="A terminal window runs fastfetch. On the left is a dot portrait of Alexander the Great. On the right are Deniz's details: first year at the University of Victoria, based in Victoria, BC, software developer at Leanpub, earlier internships at IMB and Kineton, the projects skeinwise, quantview and devkit, upstream work on swift-foundation, ccluster, ruby-lsp, stickler and cyclonedx, interests in football, history and quantitative finance, the languages Albanian, English, German and French, and his email and LinkedIn.">
 
 ## Hi, I'm Deniz
 
@@ -7,6 +7,8 @@ I'm a first-year student at the University of Victoria and a software developer 
 **Website:** [denizikili.vercel.app](https://denizikili.vercel.app). It is a study over Victoria's harbour, with a small computer on the desk that holds my work.
 
 **LinkedIn:** [linkedin.com/in/deniz-ikili](https://www.linkedin.com/in/deniz-ikili)
+
+**Email:** [denizalbania@gmail.com](mailto:denizalbania@gmail.com)
 
 ### Where I've worked
 
@@ -86,7 +88,7 @@ Under review:
 - **Languages:** Albanian (native), English (C1), German (A2), French (A2).
 - **Certification:** EC-Council Ethical Hacking Essentials.
 
-To work on something together, open an issue on any of my repositories or message me on [LinkedIn](https://www.linkedin.com/in/deniz-ikili).
+To work on something together, email me at [denizalbania@gmail.com](mailto:denizalbania@gmail.com), open an issue on any of my repositories, or message me on [LinkedIn](https://www.linkedin.com/in/deniz-ikili).
 
 ---
 
